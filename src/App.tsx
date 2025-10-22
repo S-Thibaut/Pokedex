@@ -4,7 +4,7 @@ import PokemonCard from "./components/PokemonCard";
 
 const pokemonList = [
   {
-    name: "bulbasaur",
+    name: "Bulbasaur",
     imgSrc: "https://www.pokepedia.fr/images/e/ef/Bulbizarre-RFVF.png"
   },
   {
@@ -21,7 +21,7 @@ const pokemonList = [
 function App() {
   return (
     <>
-     <PokemonCard pokemon={pokemonList[2]} />
+     <PokemonCard pokemon={pokemonList[0]} />
     </>
   );
 }

@@ -1,3 +1,10 @@
+
+interface PokemonCard {
+  name: string;
+  imgSrc?: string;
+}
+
+
 function PokemonCard({pokemon}) {
   return (
     <figure>
