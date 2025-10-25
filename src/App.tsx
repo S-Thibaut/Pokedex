@@ -31,28 +31,35 @@ const pokemonList = [
 ];
 
 function App() {
-  
   const [pokemonName, setPokemonName] = useState("Bulbasaur");
 
   const pokemon = pokemonList.find((pokemon) => pokemon.name === pokemonName);
 
-  if (pokemon == null) {
+  if (!pokemon) {
     throw new Error("Invalid pokemon name");
   }
 
   return (
     <section className="PokemonShow">
-      <PokemonCard DataPokemon={pokemon} />
-        <section className="PokemonButton">
-        <button type="button" onClick={() => setPokemonName("Bulbasaur")}>Bulbasaur</button>
-        <button type="button" onClick={() => setPokemonName("Mew")}>Mew</button>
-        <button type="button" onClick={() => setPokemonName("Pikachu")}>Pikachu</button>
-        <button type="button" onClick={() => setPokemonName("Charmander")}>Charmander</button>
-        <button type="button" onClick={() => setPokemonName("Squirtle")}>Squirtle</button>
-        <button type="button" onClick={() => setPokemonName("Meowth")}>Meowth</button>
+      <h1>Pokemon List</h1>
+
+      <section className="PokemonButton">
+        <ul>
+          {pokemonList.map((poke) => (
+            <li key={poke.name}>
+              <button
+                onClick={() => setPokemonName(poke.name)}
+                className={poke.name === pokemonName ? "active" : ""}
+              >
+                {poke.name}
+              </button>
+            </li>
+          ))}
+        </ul>
       </section>
+
+      <PokemonCard DataPokemon={pokemon} />
     </section>
   );
 }
-
 export default App;

@@ -1,32 +1,53 @@
-.PokemonButton {
-    display: flex;
-    flex-direction:row;
-    justify-content: space-evenly;
-    flex-wrap: wrap;
-    gap: 10px;
-    border-radius: 15px;
-    border: 5px solid grey;
-    width: 350px ;
-    font-family: inherit;
-    font-size: 1.4rem;
-    padding: 0.5em 0em;
+.PokemonButton ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.PokemonButton li {
+  margin: 10px;
 }
 
 button {
-    font-size: 1.1em;                                
-    border: 3px solid white;
-    border-radius: 8px;
-    width: 45%;
-}
-.PokemonShow {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    align-content: space-around;
+  font-size: 1.4em;
+  font-weight: 600;
+  padding: 1em 2em;
+  min-width: 160px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  background-color: #555;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
 }
 
 button:hover {
   background-color: #777;
   border-color: white;
+}
+
+button.active {
+  background-color: #00aaff;
+  border-color: white;
+  color: white;
+}
+
+.PokemonShow {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    justify-content: center;
+}
+
+.PokemonShow h1 {
+    display: flex;
+    justify-content: center;
+}
+
+body {
+    display: flex;
+    justify-content: center;
 }
