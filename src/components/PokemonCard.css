@@ -1,0 +1,26 @@
+.StylePokemon {
+   font-size: 3rem;
+   color: white;
+   display: flex;
+   flex-direction: column; 
+   align-items: center;
+}
+
+.StylePokemon img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border: 5px solid grey ; 
+    border-top-right-radius: 15%;
+    border-top-left-radius: 15%;
+}
+.StylePokemon figcaption {
+    border: 5px solid grey ; 
+    border-bottom-right-radius: 15%;
+    border-bottom-left-radius: 15%;
+    width: 350px;
+    height: 100px;
+    align-content: center;
+    text-align: center;
+
+}

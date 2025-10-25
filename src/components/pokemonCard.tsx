@@ -1,3 +1,5 @@
+import "./PokemonCard.css"
+
 
 interface PokemonCard {
   name: string;
@@ -5,16 +7,16 @@ interface PokemonCard {
 }
 
 
-function PokemonCard({pokemon}) {
+function PokemonCard({DataPokemon}) {
   return (
-    <figure>
-      {pokemon.imgSrc ? <img src={pokemon.imgSrc} alt={pokemon.name} />
+    <figure className="StylePokemon">
+      {DataPokemon.imgSrc ? <img src={DataPokemon.imgSrc} alt={DataPokemon.name} />
         : <p>???</p>
       }
-      <figcaption>{pokemon.name}</figcaption>
+      <figcaption>{DataPokemon.name}</figcaption>
     </figure>
   );
-  
 }
+
 
 export default PokemonCard;
